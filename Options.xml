@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<options>
+  <option ID="Option_Earendil_ScrollSpeed_Sensitivity"
+          DisplayText="Mouse scroll speed"
+          Category="Mods: Scroll Speed"
+          Type="Slider"
+          Min="1" Max="200" Increment="1"
+          Default="30">
+    <helptext>
+      Mouse-wheel scroll speed as a percent of the Unity default.
+      Lower values scroll slower; 100 is vanilla Unity sensitivity.
+    </helptext>
+  </option>
+</options>

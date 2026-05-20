@@ -1,0 +1,8 @@
+{
+  "ID": "Earendil_ScrollSpeed",
+  "Title": "Scroll Speed",
+  "Description": "Reduces UI mouse-wheel scroll sensitivity in every ScrollRect.",
+  "Author": "earendil",
+  "Version": "0.1.0",
+  "Tags": "UI, QoL"
+}
